@@ -1,2 +1,2 @@
 # cobol-check-automation
-Automating COBOL testing with cobolcheck and GitHub Actions.
+Automatizando testes **COBOL** com cobolcheck e GitHub Actions.
